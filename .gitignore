@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Local SQLite database, scan screenshots, diffs & reports
+data/
+
+# Environment variables (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Test & workspace artifacts
+.playwright-cli/
+.aistudio/
+public/assets/aistudio/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
